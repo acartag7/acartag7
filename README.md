@@ -6,7 +6,7 @@ I stay close to the code. Most of my work is around Kubernetes, Kafka, cloud inf
 
 Lately I have been focused on AI-agent workflows: runtime controls, approval gates, MCP tools, review loops, provenance, and safer automation around real engineering work.
 
-Based in Bern, Switzerland. Relocating to Prague, Czechia.
+Based in Bern, Switzerland.
 
 ---
 
