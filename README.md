@@ -1,14 +1,42 @@
 # Arnold Cartagena
 
-Senior platform engineer and technical lead working on infrastructure automation, developer tooling, and AI-assisted engineering systems.
+Senior platform engineer and technical lead. I build infrastructure automation, developer tooling, and runtime controls for AI agents.
 
-I stay close to the code. Most of my work is around Kubernetes, Kafka, cloud infrastructure, internal developer platforms, CI/CD, observability, and the tooling that helps engineers ship and operate systems with less manual work.
+Most of my background is Kubernetes, Kafka, cloud platforms, CI/CD, and internal developer platforms. Lately the work is about making agents follow process: rules checked before a tool runs, short-lived login instead of pasted API keys, and a record of what was allowed.
 
-Lately I have been focused on AI-agent workflows: runtime controls, approval gates, MCP tools, review loops, provenance, and safer automation around real engineering work.
+I am building [Edictum](https://edictum.ai) — runtime governance for AI agents. Contracts enforce what tools can do, before they execute.
 
 Based in Bern, Switzerland.
 
 ---
+
+## Current work
+
+These are the projects that are actively maintained.
+
+| Project | What it does |
+| --- | --- |
+| [Edictum](https://github.com/edictum-ai/edictum) | The lock: rules checked before each agent action. Allow, block, or ask a human, and keep a record. SDKs for [Python](https://github.com/edictum-ai/edictum), [TypeScript](https://github.com/edictum-ai/edictum-ts), and [Go](https://github.com/edictum-ai/edictum-go). ([docs](https://docs.edictum.ai)) |
+| [mcp-sso](https://github.com/acartag7/mcp-sso) | Enterprise login for remote MCP servers. Your identity provider stays the source of truth; clients stop pasting long-lived API keys into config. |
+| [captatum](https://github.com/acartag7/captatum) | Web fetch for agents: read a URL, render JavaScript only when needed, return a provenance receipt. Fetched content is treated as untrusted data, never as instructions. |
+| [spec-reviewer](https://github.com/acartag7/spec-reviewer) | Local-first Markdown spec reviewer with source-anchored feedback for agent and human review loops. |
+
+## Also in the toolbox
+
+| Project | What it does |
+| --- | --- |
+| [qratum](https://github.com/acartag7/qratum) | Local librarian for AI coding sessions. Published `v0.1.0` is the vault-first baseline; the next product direction is specified and not shipped yet. ([qratum.dev](https://qratum.dev)) |
+| [engineering-os](https://github.com/acartag7/engineering-os) | The process and quality rules behind how I ship: specs, review gates, and verification loops. |
+| [pasteforward](https://github.com/acartag7/pasteforward) | Small CLI that makes image paste work in Claude Code and Codex over SSH. |
+| [handoff-guard](https://github.com/acartag7/handoff-guard) | Earlier library: structured-output validation for LLM workflows with retry feedback. Last release February 2026. |
+
+## Research
+
+Frozen companion to the paper, not an active product repo.
+
+- [**Mind the GAP**](https://arxiv.org/abs/2602.16943) — *Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents*. arXiv, Feb 2026.
+- [**gap-benchmark**](https://github.com/acartag7/gap-benchmark) — Published benchmark and [dataset](https://huggingface.co/datasets/acartag7/gap-benchmark) behind that paper. The repo is the research artifact; it is not under active development.
+- [**ai-monoculture**](https://github.com/acartag7/ai-monoculture) — Measuring architectural convergence across 6 frontier models and 144 completions.
 
 ## What I Build
 
@@ -16,30 +44,6 @@ Based in Bern, Switzerland.
 - **Data and integration platforms:** Kafka, Kafka Connect, API platforms, event-driven workflows, and cloud migration patterns.
 - **AI-assisted engineering systems:** agent workflows, MCP tools, runtime enforcement, review loops, and human-gated automation.
 - **Research and evaluation:** practical work on tool-call safety, AI coding workflows, and failure modes in AI-assisted software delivery.
-
-## Agent And MCP Tooling
-
-| Project | What it does |
-| --- | --- |
-| [captatum](https://github.com/acartag7/captatum) | MCP web-fetch for agents: fetch any URL, render JS when needed, SSRF-guarded, with a provenance receipt on every response. Fetched content is treated as untrusted data, never instructions. |
-| [mcp-sso](https://github.com/acartag7/mcp-sso) | OAuth 2.1 for remote MCP servers: spec-correct resource-server verification plus an AS bridge giving clients DCR/PKCE while your existing IdP stays the identity source. |
-| [qratum](https://github.com/acartag7/qratum) | Local librarian for AI coding sessions — capture, search, redact, and review Claude and Codex work. ([qratum.dev](https://qratum.dev)) |
-| [spec-reviewer](https://github.com/acartag7/spec-reviewer) | Local-first Markdown spec reviewer with source-anchored feedback for agent and human review loops. |
-| [handoff-guard](https://github.com/acartag7/handoff-guard) / [handoff-guard-ts](https://github.com/acartag7/handoff-guard-ts) | Structured-output validation for LLM workflows with retry feedback. |
-| [pasteforward](https://github.com/acartag7/pasteforward) | Small CLI utility that makes image paste work in Claude Code and Codex over SSH. |
-| [engineering-os](https://github.com/acartag7/engineering-os) | The process and quality rules behind how I ship: specs, review gates, and verification loops. |
-
-## Security Product Line
-
-| Project | What it does |
-| --- | --- |
-| [Edictum](https://github.com/edictum-ai/edictum) | Runtime governance for AI agents: allow, block, or require approval on tool calls, and record every decision before it executes. SDKs for [Python](https://github.com/edictum-ai/edictum), [TypeScript](https://github.com/edictum-ai/edictum-ts), [Go](https://github.com/edictum-ai/edictum-go), and [OpenClaw](https://github.com/edictum-ai/edictum-openclaw). |
-
-## Research
-
-- [**Mind the GAP**](https://arxiv.org/abs/2602.16943) — *Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents*. arXiv, Feb 2026.
-- [**gap-benchmark**](https://github.com/acartag7/gap-benchmark) — Measuring text-safety vs tool-call-safety divergence across regulated domains.
-- [**ai-monoculture**](https://github.com/acartag7/ai-monoculture) — Measuring architectural convergence across 6 frontier models and 144 completions.
 
 ## Best Fit
 
