@@ -1,39 +1,31 @@
 # Arnold Cartagena
 
-Senior AI Enablement Engineer at [vCluster](https://www.vcluster.com), open-source developer, and independent security researcher based in Prague, Czechia.
+I’m a Senior AI Enablement Engineer at [vCluster](https://www.vcluster.com). I build infrastructure for AI agents and help teams evaluate what those agents do.
 
-I build AI systems and infrastructure that help engineering teams move from experiments to reliable production workflows. My background is in platform engineering, Kubernetes, distributed systems, developer tooling, and infrastructure automation.
+In my own lab, I study how operating systems and virtual machines keep workloads apart. I publish the experiments at [Edictum Labs](https://edictum.ai).
 
-Alongside my professional work, I conduct independent vulnerability research and develop experimental defensive systems through [Edictum Labs](https://edictum.ai).
+[LinkedIn](https://www.linkedin.com/in/arnold-cartagena) · [CV](https://cv.arnoldcartagena.com) · [Research archive](https://edictum.ai/notes)
 
-## Engineering
+## Selected research
 
-- AI infrastructure, agentic systems, and AI-assisted engineering workflows.
-- Agent evaluation, reliability, runtime controls, and human-in-the-loop automation.
-- Cloud-native infrastructure, Kubernetes, distributed systems, and developer platforms.
+**[A lab-assisted Firecracker escape, one dependency at a time](https://edictum.ai/notes/firecracker-guest-to-host-lab)**
+
+With help from the host, a command from my Firecracker guest ran as root through a known Linux kernel bug. The full run worked once. I couldn’t repeat it after a reboot.
+
+**[A macOS kernel panic that waits for an admin to run DTrace](https://edictum.ai/notes/dtrace-plant-and-wait)**
+
+Apple credited Matt Suiche and me for [CVE-2026-112476](https://support.apple.com/en-us/149230). The write-up explains why the crash only appeared when an administrator ran a tracing tool.
+
+**[Mind the GAP](https://arxiv.org/abs/2602.16943)**
+
+Ariane Teixeira and I studied whether a model that refuses a request in text also refuses to act through a tool. [Benchmark](https://github.com/acartag7/gap-benchmark)
 
 ## Open source
 
-| Project | Description |
+| Project | What it does |
 | --- | --- |
-| [Edictum](https://github.com/edictum-ai/edictum) | Runtime governance and policy enforcement for AI agents, with Python, [TypeScript](https://github.com/edictum-ai/edictum-ts), and [Go](https://github.com/edictum-ai/edictum-go) SDKs. |
-| [Qratum](https://github.com/acartag7/qratum) | Local-first capture, search, and analysis of AI-assisted development sessions. |
-| [mcp-sso](https://github.com/acartag7/mcp-sso) | OAuth 2.1 and enterprise identity infrastructure for remote MCP servers. |
-| [Captatum](https://github.com/acartag7/captatum) | Secure web-fetch tooling for AI agents, with provenance and untrusted-content handling. |
-| [Engineering OS](https://github.com/acartag7/engineering-os) | Engineering workflows built around specifications, independent review, and verification. |
-
-## Independent security research
-
-Through [Edictum Labs](https://edictum.ai), I research vulnerabilities and security boundaries across operating systems, kernels, virtualization, AI systems, and cloud-native infrastructure.
-
-My current research includes **Tourniquet**, an experimental approach to AI-assisted incident containment, adaptive runtime protection, and workload-aware vulnerability remediation.
-
-I focus on reproducible experiments, measurable security outcomes, independent verification, and responsible vulnerability disclosure.
-
-### Published research
-
-- [**Mind the GAP**](https://arxiv.org/abs/2602.16943) — *Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents*. arXiv, February 2026.
-
-## Elsewhere
-
-[LinkedIn](https://linkedin.com/in/arnold-cartagena) · [Edictum Labs](https://edictum.ai) · [CV](https://cv.arnoldcartagena.com)
+| [Edictum](https://github.com/edictum-ai/edictum) | Checks an agent’s tool calls against policy before execution. Available in Python, [TypeScript](https://github.com/edictum-ai/edictum-ts) and [Go](https://github.com/edictum-ai/edictum-go). |
+| [mcp-sso](https://github.com/acartag7/mcp-sso) | Connects remote MCP servers to an organization’s identity provider. |
+| [Captatum](https://github.com/acartag7/captatum) | Fetches web content for agents and records where it came from. |
+| [Qratum](https://github.com/acartag7/qratum) | Stores and searches AI coding sessions locally. |
+| [Engineering OS](https://github.com/acartag7/engineering-os) | Collects the specifications, review practices and checks I use to ship software. |
