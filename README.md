@@ -10,7 +10,7 @@ In my own lab, I study how operating systems and virtual machines keep workloads
 
 **[A lab-assisted Firecracker escape, one dependency at a time](https://edictum.ai/notes/firecracker-guest-to-host-lab)**
 
-A command from my guest ran as root on my lab host. I wrote about the evidence, the help I supplied and what happened when I tried again after a reboot.
+With help from the host, a command from my Firecracker guest ran as root through a known Linux kernel bug. The full run worked once. I couldn’t repeat it after a reboot.
 
 **[A macOS kernel panic that waits for an admin to run DTrace](https://edictum.ai/notes/dtrace-plant-and-wait)**
 
